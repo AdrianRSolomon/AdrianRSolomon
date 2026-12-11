@@ -115,6 +115,8 @@ My long-term objective is to develop into an experienced Infrastructure Engineer
 - Python fundamentals.
 - Git and GitHub workflows.
 
+---
+
 ## Education & Professional Development
 
 **Bachelor of Science (Hons) in Information Technology**
@@ -194,12 +196,12 @@ My long-term objective is to develop into an experienced Infrastructure Engineer
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub profile statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Most used programming languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub profile statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Most used programming languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR-USERNAME&theme=github-dark-blue&hide_border=true" height="165" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=YOUR-GITHUB-USERNAME&theme=github-dark-blue&hide_border=true" height="165" alt="GitHub contribution streak" />
 </p>
 
 ---
@@ -209,7 +211,7 @@ My long-term objective is to develop into an experienced Infrastructure Engineer
 I'm interested in connecting with IT professionals, Systems Administrators, Infrastructure Engineers and Cybersecurity professionals.
 
 <p align="left">
-  <a href="https://github.com/YOUR-USERNAME">
+  <a href="https://github.com/YOUR-GITHUB-USERNAME">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="ADD-YOUR-LINKEDIN">
